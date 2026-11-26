@@ -1,0 +1,12 @@
+# Python 3.10+
+# Install: python3 -m pip install -r requirements.txt
+# Requires ffmpeg + ffprobe on your PATH for video rendering.
+
+numpy==2.0.2
+pillow==11.3.0
+scipy==1.13.1
+opencv-python-headless==5.0.0.93
+ultralytics==8.4.163        # YOLO11n (downloads yolo11n.pt automatically if missing)
+easyocr==1.7.2              # OCR numeri di maglia (read_jersey_numbers_ocr.py)
+torch==2.8.0                # richiesto da ultralytics / easyocr
+torchvision==0.23.0
